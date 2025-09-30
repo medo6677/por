@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web Designer – Portfolio</title>
+    <meta name="description" content="Modern, lightweight 3D portfolio of a Web Designer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./main.css" />
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark fixed-top glassy">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#hero"><span class="logo-badge">WD</span> Web Designer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"
+                aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-gradient ms-lg-2 text-dark fw-bold"
+                            href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="hero" class="position-relative overflow-hidden">
+        <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="container position-relative" style="z-index:2">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7 py-5">
+                    <h1 class="display-4 fw-extrabold gradient-text mb-3">Mohamed A. AbdElfattah</h1>
+                    <p class="lead text-muted mb-4">Web Designer crafting minimalist, modern, and immersive interfaces.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#portfolio" class="btn btn-gradient text-dark fw-bold">View Work</a>
+                        <a href="#contact" class="btn btn-outline-light">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 py-5">
+                    <div class="hero-card glassy p-4 rounded-4">
+                        <h5 class="text-uppercase text-muted mb-2">Currently</h5>
+                        <p class="mb-0">Designing sleek web experiences with a focus on motion and clarity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-gradient"></div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="section-pad container">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+                <h2 class="section-title">About Me</h2>
+                <p class="text-muted">I'm a Web Designer who blends aesthetic minimalism with functional clarity. I
+                    design responsive interfaces, craft intuitive UX, and add subtle motion that delights without
+                    distracting. I love working with modern web stacks and exploring creative 3D on the web.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-card glassy p-4 rounded-4">
+                    <ul class="list-unstyled mb-0 small text-muted">
+                        <li>• Focus: UI/UX, interaction design, web animation</li>
+                        <li>• Tools: Figma, Blender (basic), Three.js, GSAP</li>
+                        <li>• Values: clarity, performance, accessibility</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="section-pad container">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="section-title mb-0">Portfolio</h2>
+            <small class="text-muted">Interactive 3D cards</small>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card project-card tilt glassy h-100 p-3 rounded-4" data-title="Landing Page" data-url="#">
+                    <div class="project-canvas" aria-hidden="true"></div>
+                    <h5 class="mt-3">Landing Page</h5>
+                    <p class="text-muted mb-0">Minimal marketing page with motion.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card tilt glassy h-100 p-3 rounded-4" data-title="Shop UI" data-url="#">
+                    <div class="project-canvas" aria-hidden="true"></div>
+                    <h5 class="mt-3">Shop UI</h5>
+                    <p class="text-muted mb-0">Clean e-commerce interface.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card project-card tilt glassy h-100 p-3 rounded-4" data-title="Portfolio" data-url="#">
+                    <div class="project-canvas" aria-hidden="true"></div>
+                    <h5 class="mt-3">Portfolio</h5>
+                    <p class="text-muted mb-0">Personal site with 3D accents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section-pad container">
+        <h2 class="section-title">Skills</h2>
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <div class="skill glassy p-3 rounded-4 text-center">
+                    <div class="skill-dot bg-cyan"></div>
+                    <div class="fw-bold mt-2">UI/UX</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="skill glassy p-3 rounded-4 text-center">
+                    <div class="skill-dot bg-purple"></div>
+                    <div class="fw-bold mt-2">Three.js</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="skill glassy p-3 rounded-4 text-center">
+                    <div class="skill-dot bg-green"></div>
+                    <div class="fw-bold mt-2">GSAP</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="skill glassy p-3 rounded-4 text-center">
+                    <div class="skill-dot bg-blue"></div>
+                    <div class="fw-bold mt-2">Figma</div>
+                </div>
+            </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="section-pad container">
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <h2 class="section-title">Contact</h2>
+                <form id="contactForm" class="glassy p-4 rounded-4"
+                    action="https://formsubmit.co/Mohamadahmad3669@gmail.com" method="POST">
+                    <!-- FormSubmit meta fields -->
+                    <input type="hidden" name="_subject" value="New message from portfolio" />
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_template" value="table" />
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" name="name" placeholder="Your name" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" name="email" placeholder="you@example.com" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" name="message" rows="4" placeholder="Hello!" required></textarea>
+                    </div>
+                    <button class="btn btn-gradient text-dark fw-bold w-100" type="submit">Send</button>
+                </form>
+            </div>
+            <div class="col-lg-6">
+                <div class="glassy p-4 rounded-4 h-100">
+                    <h5>Social</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a id="linkLinkedIn" class="link-neon" href="#" target="_blank" rel="noopener">LinkedIn</a>
+                        </li>
+                        <li><a id="linkGitHub" class="link-neon" href="#" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a id="linkX" class="link-neon" href="#" target="_blank" rel="noopener">X</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="py-4 text-center text-muted small">
+        <div class="container">© <span id="year"></span> Web Designer. All rights reserved.</div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+
+</html>

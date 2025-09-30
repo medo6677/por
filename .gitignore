@@ -1,0 +1,21 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Node/Build (not used, but safe)
+node_modules/
+dist/
+build/
+.cache/
+
+# Env / secrets
+.env
+.env.*
+
+# Misc
+*.map
+*.swp
+.idea/
+.vscode/
